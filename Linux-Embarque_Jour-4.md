@@ -1,4 +1,4 @@
-**# 14/04/16**
+## 14/04/16
 
 Réalisation du TP4 - Création de l’image physique de la carte SD
 Test de l’image avec la commande adéquate dans qemu n’a pas fonctionné
