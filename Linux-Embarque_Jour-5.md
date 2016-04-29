@@ -8,7 +8,7 @@
 
 2) Chargement des modules pour la lecture des GPIO
 3) Création de la BDD avec MongoDB (mlab.com)
-Key : LOfDlu3AOFaGioAYucPxA_WUUBMiAxd9
+- Key : LOfDlu3AOFaGioAYucPxA_WUUBMiAxd9
 - Création d’un fichier batch pour envoyer les données vers mongoDB
 
 Problèmes rencontrés :
