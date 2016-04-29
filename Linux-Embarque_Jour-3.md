@@ -1,4 +1,4 @@
-**# 13/04/16**
+## 13/04/16
 
 Problèmes rencontrés : 
 - Mise en place de l'environnement de développement
