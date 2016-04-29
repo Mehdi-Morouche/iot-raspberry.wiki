@@ -1,4 +1,4 @@
-**# 15/04/16**
+## 15/04/16
 
 1) Connexion à Internet pour la Raspberry établie
 Activation du partage de connexion entre l’ordinateur et la Raspberry
