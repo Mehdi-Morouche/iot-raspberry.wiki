@@ -1,4 +1,4 @@
-**# 12/04/16**
+## 12/04/16
 
 Premier lancement de la Raspberry Pi avec Raspbian qui est l’OS supportée officiellement par la fondation Raspberry.
 Aucune anomalie rencontrée, la Raspberry démarre correctement
